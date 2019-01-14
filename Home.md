@@ -1,4 +1,5 @@
 Welcome to the Projekt-IO wiki!
+
 Retrospektywa sprintu #1:
 
 Powinniśmy zacząć:
@@ -14,7 +15,7 @@ Powinniśmy kontynuować:
 Powinniśmy przestać:
 * robić większość na ostatnią chwilę
 
-Retrospektywa sprintu #1:
+Retrospektywa sprintu #2:
 
 Powinniśmy zacząć:
 * więcej korzystać z testów
