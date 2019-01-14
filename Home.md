@@ -13,3 +13,17 @@ Powinniśmy kontynuować:
 
 Powinniśmy przestać:
 * robić większość na ostatnią chwilę
+
+Retrospektywa sprintu #1:
+
+Powinniśmy zacząć:
+* więcej korzystać z testów
+* poprawić komunikację
+* bardziej dbać o organizację pracy
+
+Powinniśmy kontynuować:
+* wspólne rozwiązywanie problemów
+* korzystanie z Github projects
+
+Powinniśmy przestać:
+* odkładać sprint na ostatnią chwilę
